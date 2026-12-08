@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMORA | Registration Success</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>FORMORA</h1>
+        <p>Registration Portal</p>
+    </header>
+
+    <main class="container success-card">
+
+        <h2>✓ Registration Successful!</h2>
+
+        <p class="subtitle">
+            Your details have been saved successfully.
+        </p>
+
+        <div class="details">
+
+            <p><strong>Name:</strong> <span id="studentName"></span></p>
+
+            <p><strong>Email:</strong> <span id="studentEmail"></span></p>
+
+            <p><strong>Age:</strong> <span id="studentAge"></span></p>
+
+            <p><strong>Course:</strong> <span id="studentCourse"></span></p>
+
+        </div>
+
+        <button onclick="window.location.href='index.html'">
+            Register Another Student
+        </button>
+
+    </main>
+
+    <footer>
+        <p>© 2026 FORMORA. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+
+        const student = JSON.parse(
+            localStorage.getItem("formoraStudent") || "null"
+        );
+
+        if (!student) {
+
+            document.querySelector(".success-card").innerHTML =
+                "<h2>No registration found</h2>" +
+                "<button onclick=\"location.href='index.html'\">" +
+                "Go to Registration</button>";
+
+        } else {
+
+            document.getElementById("studentName").textContent =
+                student.name;
+
+            document.getElementById("studentEmail").textContent =
+                student.email;
+
+            document.getElementById("studentAge").textContent =
+                student.age;
+
+            document.getElementById("studentCourse").textContent =
+                student.course;
+
+        }
+
+    </script>
+
+</body>
+</html>

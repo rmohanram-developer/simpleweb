@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    min-height: 100vh;
+}
+
+.header {
+    background: #1d4ed8;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.header h1 {
+    font-size: 35px;
+    letter-spacing: 2px;
+}
+
+.header p {
+    margin-top: 8px;
+}
+
+.container {
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.container h2 {
+    color: #1e40af;
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    margin: 10px 0 25px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+    color: #334155;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #93c5fd;
+    border-color: #2563eb;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: #2563eb;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e40af;
+}
+
+#errorMessage {
+    color: #dc2626;
+    margin-top: 12px;
+    text-align: center;
+}
+
+.success-card {
+    text-align: center;
+}
+
+.success-card h2 {
+    color: #15803d;
+    margin-bottom: 20px;
+}
+
+.details {
+    background: #f1f5f9;
+    padding: 18px;
+    border-radius: 10px;
+    text-align: left;
+    line-height: 2;
+    overflow-wrap: anywhere;
+}
+
+.details p {
+    border-bottom: 1px solid #dbeafe;
+}
+
+footer {
+    text-align: center;
+    color: #64748b;
+    padding: 20px;
+}
+
+@media (max-width: 500px) {
+    .container {
+        margin: 25px 15px;
+        padding: 22px;
+    }
+}
